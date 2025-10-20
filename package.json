@@ -112,7 +112,7 @@
     "@mytonwallet/eslint-config": "github:mytonwallet-org/eslint-config#03e3491cf5ffd909041c53fa91bebd69a36ca3a8",
     "@mytonwallet/stylelint-whole-pixel": "github:mytonwallet-org/stylelint-whole-pixel#fd07e44d786460f7d469076b1d2cb1b05297896c",
     "@mytonwallet/webpack-watch-file-plugin": "github:mytonwallet-org/webpack-watch-file-plugin#747b7fd29da9a928aa8b63299adfba461d2f1231",
-    "@playwright/test": "1.52.0",
+    "@playwright/test": "1.56.1",
     "@statoscope/cli": "5.29.0",
     "@statoscope/webpack-plugin": "5.29.0",
     "@stylistic/stylelint-plugin": "3.1.2",
